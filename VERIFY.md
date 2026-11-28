@@ -12,4 +12,13 @@ To inspect Authenticode signing status:
 
     Get-AuthenticodeSignature .\TavMessengerSetup.exe
 
-No installer digest or signing claim is published until the actual binary is verified.
+## Windows v5.0.1
+
+- Filename: TavMessengerSetup.exe
+- Size: 110521854 bytes
+- SHA-256: `71ced9745bbfadfe8f49d4505e5ee994ed5f710db87f2f76cd6ae7b97d44b7e5`
+- Signing status: unsigned
+- NSIS archive integrity: passed
+- PE checksum: warning reported
+
+[Release and checksum file](https://github.com/TavMessenger/tav-releases/releases/tag/windows-v5.0.1). Runtime functionality has not been independently verified.
