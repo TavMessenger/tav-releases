@@ -13,9 +13,9 @@
 | Platform | Access |
 | --- | --- |
 | Web | [Open Tav Messenger](https://app.tavmessenger.net) |
-| Windows | [Visit the official website](https://tavmessenger.net) for available downloads |
+| Windows | [Download Windows v5.0.1](https://github.com/TavMessenger/tav-releases/releases/tag/windows-v5.0.1) |
 
-Verified Windows installer assets will be added to [GitHub Releases](https://github.com/TavMessenger/tav-releases/releases) after validation.
+Windows v5.0.1 is now published with a SHA-256 verification file. The installer is unsigned; archive integrity passed, but runtime functionality has not been independently verified. See the release notes for details.
 
 ## Release resources
 
