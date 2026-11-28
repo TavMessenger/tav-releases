@@ -8,4 +8,4 @@ Open https://app.tavmessenger.net in a supported modern browser. Follow the appl
 
 Consult https://tavmessenger.net for current installer availability. Download only from official distribution channels. Check the release version and verify published integrity information when available.
 
-No Windows installer has yet been validated or attached to this repository.
+[Download Windows v5.0.1](https://github.com/TavMessenger/tav-releases/releases/tag/windows-v5.0.1). The installer is unsigned and may trigger SmartScreen. Review the release notes and verify the SHA-256 digest before installation.
